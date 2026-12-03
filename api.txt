@@ -1,0 +1,11 @@
+# live config
+version=1.0.1
+update_name=WINTER
+snowy=false
+spring=false
+summer=false
+fall=false
+halloween=false
+thanksgiving=false
+christmas=true
+hail=false
